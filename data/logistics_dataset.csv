@@ -1,0 +1,1001 @@
+package_id,distance_km,package_weight_kg,traffic_level,weather_condition,vehicle_type,warehouse_processing_hours,delivery_time_hours,delivery_status
+1,452.58,5.96,Medium,Clear,Van,2.46,13.7,On Time
+2,1141.1,16.49,High,Rain,Van,2.35,45.59,Delayed
+3,879.73,26.25,Low,Rain,Truck,7.3,33.54,Delayed
+4,720.4,22.1,Medium,Clear,Van,2.37,21.99,On Time
+5,191.44,24.29,Medium,Clear,Truck,2.54,10.41,On Time
+6,191.41,19.93,High,Clear,Bike,6.2,16.79,On Time
+7,74.41,20.92,High,Clear,Truck,3.87,8.62,On Time
+8,1040.08,25.55,Low,Clear,Truck,6.33,32.84,Delayed
+9,723.33,7.87,Medium,Rain,Bike,0.99,29.47,Delayed
+10,851.15,14.94,Low,Clear,Van,4.16,22.08,On Time
+11,29.6,7.03,Medium,Clear,Bike,0.75,3.24,On Time
+12,1164.04,29.64,Low,Clear,Van,0.97,25.71,Delayed
+13,999.77,28.35,Low,Rain,Van,7.3,32.76,Delayed
+14,258.75,1.66,Medium,Clear,Van,1.54,8.41,On Time
+15,222.28,21.31,Medium,Rain,Bike,4.49,15.44,On Time
+16,224.17,27.79,Low,Clear,Bike,3.58,11.86,On Time
+17,368.57,5.83,Medium,Rain,Bike,3.11,17.69,On Time
+18,632.08,17.25,Medium,Rain,Van,7.25,26.58,Delayed
+19,521.17,27.51,Low,Clear,Van,0.66,13.89,On Time
+20,353.02,1.5,High,Clear,Truck,5.48,19.55,On Time
+21,736.16,21.07,Low,Clear,Van,7.73,23.68,On Time
+22,171.7,9.27,Medium,Clear,Van,4.7,10.14,On Time
+23,354.11,27.77,Medium,Rain,Truck,7.53,22.06,On Time
+24,442.8,29.15,Low,Rain,Van,0.89,13.84,On Time
+25,550.0,28.36,Low,Rain,Truck,3.64,20.54,On Time
+26,943.29,14.49,Medium,Rain,Van,2.45,30.47,Delayed
+27,243.61,25.93,High,Clear,Bike,5.98,18.87,On Time
+28,619.51,25.41,Medium,Clear,Bike,7.86,30.61,Delayed
+29,712.94,9.91,Medium,Rain,Van,2.42,22.64,On Time
+30,60.51,24.95,Medium,Clear,Bike,5.41,10.63,On Time
+31,731.02,1.59,Low,Rain,Van,1.99,19.09,On Time
+32,208.78,18.09,Medium,Clear,Van,4.74,12.12,On Time
+33,82.74,7.29,High,Clear,Van,3.98,7.57,On Time
+34,1138.92,4.06,Low,Storm,Van,7.79,41.1,Delayed
+35,1158.93,2.77,Low,Clear,Bike,5.06,34.66,Delayed
+36,971.03,21.04,Low,Storm,Van,3.12,32.84,Delayed
+37,369.01,10.53,Medium,Storm,Van,1.36,16.62,On Time
+38,121.72,21.88,High,Rain,Truck,1.63,10.08,On Time
+39,822.66,2.43,Low,Rain,Van,2.19,20.99,On Time
+40,530.98,9.8,Medium,Clear,Truck,2.38,18.43,On Time
+41,150.84,16.41,Low,Rain,Truck,6.88,13.46,On Time
+42,596.74,23.83,High,Clear,Van,4.71,25.71,Delayed
+43,46.09,9.9,Low,Clear,Bike,4.43,6.21,On Time
+44,1091.64,18.96,Medium,Rain,Van,1.36,33.46,Delayed
+45,314.24,26.64,Medium,Clear,Van,6.95,17.21,On Time
+46,796.71,18.67,Medium,Clear,Van,5.92,27.12,Delayed
+47,377.49,7.37,Medium,Clear,Van,1.01,10.63,On Time
+48,626.48,1.22,Low,Clear,Van,5.81,16.71,On Time
+49,658.32,26.17,Medium,Rain,Van,4.58,25.42,Delayed
+50,225.9,1.13,Low,Clear,Van,1.11,6.45,On Time
+51,1163.65,26.3,Low,Storm,Bike,3.94,50.95,Delayed
+52,931.28,16.1,Medium,Rain,Truck,4.14,36.37,Delayed
+53,1127.7,28.2,Low,Rain,Bike,1.74,39.54,Delayed
+54,1074.32,24.06,Low,Clear,Bike,7.59,37.22,Delayed
+55,719.49,29.94,Medium,Rain,Van,6.87,29.87,Delayed
+56,1106.64,10.85,High,Clear,Van,5.52,40.6,Delayed
+57,110.75,23.13,Medium,Rain,Van,3.97,8.74,On Time
+58,239.2,12.36,Low,Clear,Bike,3.59,11.47,On Time
+59,59.05,14.66,Low,Rain,Van,5.38,8.68,On Time
+60,393.77,19.01,High,Storm,Van,4.59,25.27,Delayed
+61,469.47,26.27,Low,Clear,Truck,0.97,14.45,On Time
+62,329.26,29.53,Low,Clear,Truck,4.34,15.15,On Time
+63,995.34,23.16,Medium,Rain,Van,6.55,35.94,Delayed
+64,431.32,12.82,Medium,Clear,Van,3.94,15.14,On Time
+65,340.72,12.93,Medium,Rain,Van,0.89,12.28,On Time
+66,653.52,22.26,Low,Clear,Bike,6.4,24.54,Delayed
+67,173.4,7.54,Low,Clear,Van,2.01,5.74,On Time
+68,963.63,3.76,High,Storm,Van,2.44,49.03,Delayed
+69,94.09,10.96,Low,Rain,Truck,1.74,6.33,On Time
+70,1184.33,8.97,Medium,Rain,Bike,2.98,48.21,Delayed
+71,927.83,9.24,Medium,Clear,Van,6.18,28.31,Delayed
+72,242.47,7.39,Medium,Rain,Van,4.4,12.12,On Time
+73,11.6,1.74,Low,Clear,Van,2.04,3.26,On Time
+74,979.48,1.03,Low,Rain,Bike,7.08,36.17,Delayed
+75,849.69,29.64,Medium,Rain,Truck,7.1,37.87,Delayed
+76,876.16,13.12,High,Clear,Van,7.03,35.96,Delayed
+77,926.67,11.84,High,Clear,Van,2.29,33.03,Delayed
+78,93.48,20.55,Low,Clear,Bike,3.88,8.65,On Time
+79,433.37,6.94,Low,Rain,Van,7.89,19.09,On Time
+80,143.46,28.52,High,Clear,Van,6.29,12.96,On Time
+81,1036.41,23.7,Medium,Rain,Bike,0.7,42.03,Delayed
+82,749.84,3.14,High,Clear,Bike,0.99,33.08,Delayed
+83,400.42,12.82,Low,Rain,Truck,3.98,16.63,On Time
+84,80.95,26.43,Medium,Rain,Bike,7.32,13.29,On Time
+85,376.62,28.37,Medium,Clear,Bike,4.54,20.24,On Time
+86,393.59,14.29,Medium,Clear,Van,4.23,14.88,On Time
+87,876.88,18.6,Medium,Clear,Truck,1.29,28.45,Delayed
+88,766.88,5.43,Low,Rain,Bike,5.43,29.28,Delayed
+89,1065.22,29.74,Medium,Rain,Van,6.67,38.45,Delayed
+90,569.3,7.33,Low,Clear,Bike,3.35,19.08,On Time
+91,147.92,28.31,Medium,Rain,Bike,6.32,14.6,On Time
+92,857.33,19.66,High,Clear,Bike,7.73,46.02,Delayed
+93,914.14,18.43,Medium,Clear,Truck,2.03,29.87,Delayed
+94,675.73,15.62,High,Storm,Bike,4.42,50.11,Delayed
+95,926.31,7.3,Low,Clear,Bike,2.65,27.43,Delayed
+96,595.09,5.71,Medium,Clear,Van,6.45,21.83,On Time
+97,629.67,7.0,High,Clear,Truck,4.83,30.17,Delayed
+98,515.91,6.0,Low,Clear,Bike,5.26,19.11,On Time
+99,35.38,23.5,Low,Clear,Van,6.48,10.44,On Time
+100,133.93,10.83,Medium,Clear,Bike,3.47,8.93,On Time
+101,42.56,2.21,Low,Rain,Van,7.36,9.74,On Time
+102,765.51,29.09,Medium,Clear,Van,4.5,25.54,Delayed
+103,380.66,26.57,High,Clear,Van,1.68,15.39,On Time
+104,612.74,27.87,Medium,Clear,Van,5.72,22.92,On Time
+105,1089.54,29.85,Low,Clear,Van,6.45,29.41,Delayed
+106,302.9,5.63,Medium,Rain,Bike,2.88,15.09,On Time
+107,495.41,12.19,Medium,Storm,Van,6.93,26.9,Delayed
+108,907.88,22.87,Low,Clear,Bike,7.3,32.5,Delayed
+109,278.41,21.03,Medium,Rain,Truck,2.58,13.96,On Time
+110,96.99,5.04,Medium,Clear,Truck,7.88,12.02,On Time
+111,351.25,24.57,Medium,Clear,Truck,1.56,14.63,On Time
+112,197.66,7.12,Low,Clear,Truck,2.02,7.91,On Time
+113,1115.99,7.1,Medium,Clear,Van,1.88,29.39,Delayed
+114,970.7,16.34,Low,Clear,Van,7.2,27.42,Delayed
+115,761.92,17.99,Low,Rain,Bike,5.41,29.17,Delayed
+116,1046.4,17.61,High,Clear,Van,1.64,35.49,Delayed
+117,965.39,3.2,Medium,Storm,Van,3.8,38.53,Delayed
+118,227.95,26.39,Low,Clear,Van,5.11,12.61,On Time
+119,1071.61,8.34,Low,Clear,Truck,1.13,25.3,Delayed
+120,649.51,4.32,Low,Rain,Bike,7.12,28.84,Delayed
+121,969.89,26.72,Low,Clear,Van,6.53,27.57,Delayed
+122,1075.83,28.69,Low,Clear,Truck,4.29,31.57,Delayed
+123,385.01,25.93,Low,Rain,Bike,7.75,22.74,On Time
+124,136.51,24.38,Medium,Storm,Van,3.63,12.53,On Time
+125,277.38,19.83,Medium,Rain,Truck,7.88,19.97,On Time
+126,515.39,16.75,Medium,Rain,Van,5.51,22.1,On Time
+127,982.53,3.07,Medium,Rain,Van,5.26,32.84,Delayed
+128,1033.57,12.55,Low,Storm,Bike,1.74,43.43,Delayed
+129,13.31,11.49,High,Clear,Van,7.11,9.19,On Time
+130,615.34,8.16,High,Clear,Truck,3.71,27.74,Delayed
+131,503.81,21.84,High,Clear,Van,1.72,19.39,On Time
+132,270.42,15.13,High,Clear,Van,0.59,10.32,On Time
+133,148.24,2.89,High,Rain,Bike,4.7,13.16,On Time
+134,408.45,7.0,Medium,Rain,Bike,4.46,20.19,On Time
+135,1131.78,20.66,Low,Clear,Truck,5.9,33.8,Delayed
+136,391.23,2.75,Medium,Clear,Van,7.18,17.27,On Time
+137,624.95,25.61,Medium,Rain,Van,1.1,20.93,On Time
+138,845.11,15.11,Medium,Clear,Bike,5.99,34.35,Delayed
+139,439.54,14.68,Medium,Rain,Van,1.91,17.38,On Time
+140,1166.28,17.98,Low,Clear,Truck,6.94,35.98,Delayed
+141,1155.12,24.83,Medium,Clear,Van,6.64,35.26,Delayed
+142,305.88,10.76,High,Clear,Bike,4.56,19.28,On Time
+143,599.21,20.5,Medium,Clear,Van,5.83,21.78,On Time
+144,364.55,17.19,Medium,Rain,Truck,2.86,16.64,On Time
+145,345.38,8.38,Low,Storm,Van,4.03,14.69,On Time
+146,49.08,26.42,Medium,Rain,Truck,6.66,11.59,On Time
+147,733.43,24.02,High,Clear,Van,3.94,28.75,Delayed
+148,605.7,19.92,Medium,Clear,Truck,3.18,23.08,On Time
+149,66.52,25.59,High,Rain,Van,4.21,10.13,On Time
+150,337.98,26.09,Medium,Rain,Bike,6.71,22.91,On Time
+151,1090.38,21.4,Medium,Clear,Van,3.01,30.08,Delayed
+152,291.28,25.19,Low,Clear,Bike,1.8,12.33,On Time
+153,178.15,21.08,Medium,Rain,Truck,5.84,14.66,On Time
+154,589.9,20.56,Medium,Clear,Truck,6.69,25.48,Delayed
+155,1182.85,18.75,Medium,Clear,Van,1.25,30.25,Delayed
+156,294.26,22.71,Medium,Clear,Van,2.3,12.61,On Time
+157,808.2,5.18,High,Clear,Bike,1.56,36.76,Delayed
+158,915.14,26.49,Low,Rain,Truck,3.11,30.47,Delayed
+159,288.98,26.22,High,Storm,Van,3.88,20.04,On Time
+160,875.22,1.36,Low,Clear,Bike,6.12,28.5,Delayed
+161,444.5,24.86,Medium,Clear,Van,5.38,18.19,On Time
+162,760.61,4.3,Low,Clear,Bike,5.16,25.46,Delayed
+163,762.07,10.39,Low,Clear,Van,3.14,18.29,On Time
+164,645.25,22.43,Medium,Clear,Van,6.81,24.26,Delayed
+165,112.9,5.24,Low,Rain,Bike,4.03,7.93,On Time
+166,1003.19,24.63,Medium,Clear,Truck,7.84,38.12,Delayed
+167,388.33,25.05,High,Clear,Bike,5.26,24.78,Delayed
+168,227.89,15.47,Low,Clear,Bike,1.45,9.69,On Time
+169,53.73,0.69,High,Clear,Bike,5.57,8.67,On Time
+170,711.12,8.97,Medium,Clear,Truck,2.94,23.9,On Time
+171,814.69,18.7,Medium,Clear,Van,5.65,26.15,Delayed
+172,24.82,29.44,Low,Storm,Van,1.02,4.88,On Time
+173,616.95,19.14,Low,Clear,Bike,1.81,20.09,On Time
+174,275.66,8.16,Low,Clear,Bike,6.92,15.93,On Time
+175,775.98,19.2,Low,Rain,Van,2.2,21.09,On Time
+176,213.37,16.43,Low,Storm,Truck,6.78,15.81,On Time
+177,830.67,23.51,Medium,Clear,Truck,2.59,28.68,Delayed
+178,467.15,3.66,High,Rain,Bike,5.32,29.1,Delayed
+179,1124.39,22.95,High,Clear,Van,5.71,42.36,Delayed
+180,169.34,16.47,Medium,Clear,Truck,4.34,12.02,On Time
+181,412.57,28.91,Low,Clear,Van,2.79,14.02,On Time
+182,140.6,10.59,Low,Rain,Truck,2.09,7.69,On Time
+183,1110.01,19.16,Low,Rain,Bike,0.75,35.29,Delayed
+184,1053.42,27.99,Low,Clear,Truck,2.78,29.53,Delayed
+185,313.24,3.52,Medium,Clear,Truck,5.4,15.91,On Time
+186,793.68,28.15,Medium,Rain,Truck,7.54,36.54,Delayed
+187,981.58,20.79,Medium,Clear,Van,7.03,32.68,Delayed
+188,668.46,2.5,Medium,Clear,Van,6.25,23.29,On Time
+189,637.93,9.38,High,Rain,Truck,6.41,36.79,Delayed
+190,294.01,21.39,High,Rain,Bike,5.49,22.77,On Time
+191,116.26,2.49,Low,Rain,Van,2.45,6.43,On Time
+192,1077.17,17.67,High,Rain,Van,7.3,48.82,Delayed
+193,1081.0,10.7,High,Clear,Truck,5.53,47.65,Delayed
+194,761.56,18.82,Low,Rain,Truck,4.7,26.87,Delayed
+195,410.14,1.85,Medium,Rain,Bike,1.33,17.33,On Time
+196,422.31,26.21,Medium,Clear,Truck,3.85,18.8,On Time
+197,872.52,29.22,High,Clear,Van,3.95,33.08,Delayed
+198,1077.05,29.08,High,Clear,Bike,6.98,55.11,Delayed
+199,1065.07,22.61,Low,Clear,Van,4.6,27.32,Delayed
+200,936.95,4.34,Medium,Rain,Bike,3.35,38.05,Delayed
+201,772.23,22.87,Medium,Rain,Van,7.83,32.07,Delayed
+202,105.55,1.23,Medium,Clear,Truck,1.33,5.92,On Time
+203,198.15,1.15,Low,Clear,Van,3.67,8.13,On Time
+204,1078.77,10.05,High,Storm,Van,0.82,53.19,Delayed
+205,729.68,14.91,Medium,Clear,Truck,6.05,28.51,Delayed
+206,15.99,23.23,High,Clear,Van,7.39,11.35,On Time
+207,126.26,20.66,High,Clear,Truck,2.6,10.42,On Time
+208,797.88,13.65,Medium,Clear,Van,6.94,26.47,Delayed
+209,11.05,8.57,Medium,Clear,Truck,2.69,4.98,On Time
+210,197.17,29.92,Medium,Clear,Bike,7.33,16.78,On Time
+211,660.74,13.07,Low,Clear,Truck,6.15,22.92,On Time
+212,831.81,13.82,Medium,Clear,Bike,6.54,34.28,Delayed
+213,784.09,5.33,Low,Clear,Van,0.64,17.2,On Time
+214,273.0,23.95,Medium,Clear,Truck,7.72,18.74,On Time
+215,856.05,20.96,Low,Rain,Van,5.95,26.57,Delayed
+216,288.51,7.01,Low,Rain,Van,2.79,9.85,On Time
+217,393.85,2.93,Low,Clear,Van,6.72,14.92,On Time
+218,897.06,20.57,Low,Clear,Van,2.61,21.78,On Time
+219,781.31,19.81,Medium,Rain,Bike,7.05,38.48,Delayed
+220,1019.82,8.56,Medium,Clear,Bike,1.34,35.52,Delayed
+221,790.85,28.55,Medium,Clear,Bike,5.78,34.17,Delayed
+222,684.13,4.96,Low,Rain,Van,4.56,21.08,On Time
+223,116.94,13.25,Low,Rain,Bike,1.22,6.88,On Time
+224,444.42,28.34,Low,Rain,Van,2.31,14.39,On Time
+225,321.92,12.88,Low,Clear,Van,0.59,8.38,On Time
+226,296.57,19.34,High,Rain,Bike,4.02,21.63,On Time
+227,1167.75,12.23,Low,Clear,Van,2.76,25.94,Delayed
+228,474.75,8.59,Medium,Rain,Truck,4.99,22.44,On Time
+229,1071.0,29.53,Low,Clear,Bike,2.73,32.71,Delayed
+230,759.21,12.58,Low,Clear,Van,2.75,18.05,On Time
+231,954.8,26.88,Medium,Rain,Van,6.07,34.69,Delayed
+232,605.65,7.28,Medium,Clear,Van,0.86,16.36,On Time
+233,694.4,6.79,Low,Clear,Van,7.27,21.11,On Time
+234,593.56,1.42,Low,Storm,Van,6.89,24.49,Delayed
+235,238.32,19.72,Medium,Clear,Van,5.51,13.03,On Time
+236,868.33,11.37,Low,Clear,Bike,4.95,29.13,Delayed
+237,340.52,26.0,Low,Clear,Van,7.19,16.31,On Time
+238,34.06,14.46,High,Rain,Van,1.89,5.99,On Time
+239,776.34,29.06,Medium,Rain,Bike,1.09,33.72,Delayed
+240,216.65,5.97,Medium,Clear,Van,2.3,8.66,On Time
+241,1128.85,26.12,Medium,Rain,Truck,6.46,45.94,Delayed
+242,1144.94,23.41,Medium,Clear,Van,0.76,28.61,Delayed
+243,1098.26,23.24,Medium,Rain,Van,4.87,36.36,Delayed
+244,447.34,25.42,Medium,Clear,Truck,7.97,22.74,On Time
+245,23.47,22.95,Medium,Clear,Van,6.92,10.98,On Time
+246,1114.34,18.97,Low,Storm,Van,4.41,38.16,Delayed
+247,516.68,4.37,Medium,Clear,Truck,0.98,16.88,On Time
+248,1160.15,1.46,Medium,Clear,Truck,6.74,38.97,Delayed
+249,1156.53,27.67,High,Clear,Van,4.99,42.65,Delayed
+250,1024.35,18.69,Medium,Storm,Van,1.36,40.12,Delayed
+251,356.87,24.0,Medium,Clear,Van,1.2,12.37,On Time
+252,465.19,14.7,Low,Clear,Truck,7.32,19.76,On Time
+253,1022.11,3.96,Medium,Clear,Van,5.52,30.35,Delayed
+254,383.72,4.19,Low,Clear,Bike,6.72,18.47,On Time
+255,207.54,20.72,Low,Clear,Truck,7.09,14.25,On Time
+256,670.38,13.19,Low,Rain,Van,4.79,21.22,On Time
+257,1123.7,6.42,Medium,Storm,Bike,4.38,60.01,Delayed
+258,836.76,15.0,Low,Clear,Van,3.73,22.34,On Time
+259,686.22,2.39,Medium,Clear,Van,2.88,18.62,On Time
+260,121.13,17.67,High,Clear,Truck,3.76,11.0,On Time
+261,739.93,8.44,Low,Clear,Bike,6.3,26.42,Delayed
+262,1188.11,24.03,Medium,Rain,Truck,5.01,47.04,Delayed
+263,172.4,9.66,Medium,Clear,Van,7.19,12.55,On Time
+264,624.4,13.93,Low,Clear,Bike,3.83,21.53,On Time
+265,1053.46,0.84,High,Rain,Truck,5.05,52.38,Delayed
+266,890.22,2.64,Low,Clear,Van,5.23,24.18,Delayed
+267,837.93,12.08,Medium,Rain,Bike,4.94,38.12,Delayed
+268,844.47,14.66,Medium,Clear,Van,5.77,26.71,Delayed
+269,434.59,18.2,Medium,Rain,Truck,2.28,18.73,On Time
+270,355.84,9.1,Medium,Storm,Van,4.34,18.28,On Time
+271,972.19,21.0,Low,Rain,Bike,1.28,31.66,Delayed
+272,973.09,25.87,Low,Storm,Bike,3.38,43.71,Delayed
+273,1041.15,23.51,Medium,Clear,Bike,4.16,39.94,Delayed
+274,1096.32,1.67,Medium,Clear,Truck,5.39,36.34,Delayed
+275,616.05,14.67,High,Rain,Van,7.63,32.29,Delayed
+276,604.31,3.6,High,Clear,Bike,5.0,31.71,Delayed
+277,958.96,7.64,High,Clear,Bike,6.08,47.28,Delayed
+278,781.71,29.61,Medium,Clear,Van,4.3,25.36,Delayed
+279,843.85,4.7,Low,Clear,Truck,5.26,26.19,Delayed
+280,955.97,15.22,High,Clear,Van,1.03,32.58,Delayed
+281,1068.56,18.74,Medium,Clear,Truck,2.41,34.6,Delayed
+282,408.9,21.22,Low,Rain,Van,3.21,14.54,On Time
+283,453.82,17.01,High,Clear,Bike,4.04,25.35,Delayed
+284,117.31,0.79,High,Clear,Truck,0.84,5.99,On Time
+285,696.04,10.13,Medium,Clear,Van,1.55,18.13,On Time
+286,47.95,15.77,Low,Clear,Van,2.58,6.73,On Time
+287,561.39,3.09,Medium,Rain,Truck,7.79,27.46,Delayed
+288,653.46,10.84,High,Clear,Bike,2.99,32.28,Delayed
+289,347.42,1.48,High,Clear,Bike,4.12,19.69,On Time
+290,711.05,2.82,Low,Rain,Van,1.97,18.04,On Time
+291,41.45,12.21,Low,Clear,Bike,5.08,8.0,On Time
+292,49.63,4.42,High,Clear,Bike,2.61,5.23,On Time
+293,988.01,17.24,Medium,Clear,Bike,2.05,36.44,Delayed
+294,435.43,20.84,Medium,Storm,Bike,4.37,27.35,Delayed
+295,156.84,24.12,High,Clear,Truck,0.54,8.76,On Time
+296,629.08,6.4,Low,Clear,Bike,0.56,17.58,On Time
+297,925.14,5.44,Medium,Clear,Van,2.14,25.25,Delayed
+298,262.91,3.58,Low,Clear,Van,0.78,6.85,On Time
+299,749.35,19.27,Medium,Clear,Van,1.31,20.26,On Time
+300,106.99,21.34,High,Clear,Bike,3.04,10.83,On Time
+301,66.76,1.43,Medium,Clear,Truck,6.52,9.85,On Time
+302,639.97,28.12,High,Storm,Bike,4.79,49.33,Delayed
+303,651.06,2.03,Medium,Rain,Truck,4.35,27.15,Delayed
+304,766.73,16.47,Low,Clear,Truck,2.7,23.25,On Time
+305,872.68,21.42,Low,Rain,Van,7.49,29.96,Delayed
+306,1171.14,26.19,Medium,Clear,Van,3.48,32.85,Delayed
+307,621.98,21.57,Medium,Clear,Van,1.15,18.82,On Time
+308,390.93,24.15,Low,Rain,Van,5.13,16.62,On Time
+309,955.25,10.51,Medium,Rain,Truck,1.35,34.66,Delayed
+310,328.64,24.54,Medium,Rain,Truck,3.09,15.95,On Time
+311,529.57,2.86,Medium,Clear,Van,4.31,17.49,On Time
+312,98.76,26.9,Medium,Storm,Van,7.06,13.26,On Time
+313,35.29,16.65,Medium,Clear,Truck,4.2,7.93,On Time
+314,1155.36,24.61,Low,Rain,Truck,5.77,39.48,Delayed
+315,1004.0,13.84,Low,Storm,Van,7.95,37.1,Delayed
+316,836.69,19.49,Medium,Clear,Van,1.49,23.05,On Time
+317,493.7,16.03,Medium,Rain,Bike,2.56,23.55,On Time
+318,212.09,22.08,Low,Clear,Truck,3.46,10.85,On Time
+319,191.94,2.91,High,Clear,Bike,3.66,13.25,On Time
+320,304.04,2.28,High,Clear,Van,3.58,14.15,On Time
+321,661.33,7.79,Medium,Clear,Bike,7.31,29.77,Delayed
+322,858.94,5.21,Low,Storm,Bike,5.86,40.18,Delayed
+323,793.94,26.22,High,Rain,Van,5.06,35.85,Delayed
+324,339.52,6.97,Medium,Clear,Truck,2.82,13.25,On Time
+325,1146.06,29.29,High,Rain,Bike,6.68,66.56,Delayed
+326,886.79,10.44,High,Storm,Van,7.66,50.85,Delayed
+327,667.45,5.87,High,Clear,Bike,6.66,35.87,Delayed
+328,736.01,23.8,Medium,Storm,Bike,0.51,38.59,Delayed
+329,506.42,19.93,Low,Clear,Van,5.27,16.92,On Time
+330,301.04,15.2,Medium,Rain,Van,0.88,11.67,On Time
+331,430.39,16.88,Medium,Clear,Bike,2.43,18.06,On Time
+332,910.63,21.72,Medium,Clear,Van,0.95,23.71,On Time
+333,22.2,7.24,Low,Clear,Bike,5.03,7.54,On Time
+334,143.71,29.89,Low,Rain,Van,5.65,12.01,On Time
+335,59.97,29.26,High,Clear,Truck,1.36,6.94,On Time
+336,53.67,19.68,Medium,Clear,Truck,3.38,8.25,On Time
+337,1027.28,6.39,High,Clear,Van,3.92,36.55,Delayed
+338,845.87,20.57,High,Storm,Van,3.27,45.49,Delayed
+339,571.64,2.63,Medium,Clear,Truck,1.41,17.91,On Time
+340,121.91,1.4,Medium,Clear,Bike,3.64,8.45,On Time
+341,592.48,8.1,High,Clear,Truck,6.13,30.03,Delayed
+342,570.8,14.15,Medium,Clear,Truck,1.03,18.24,On Time
+343,211.98,26.11,Medium,Rain,Bike,1.1,12.08,On Time
+344,523.45,21.95,Low,Rain,Bike,3.16,21.36,On Time
+345,481.21,22.41,Medium,Clear,Truck,7.56,23.74,On Time
+346,740.94,13.05,Medium,Clear,Van,5.51,24.91,Delayed
+347,763.94,10.71,Low,Rain,Bike,5.59,30.08,Delayed
+348,59.14,11.45,Low,Clear,Bike,3.21,7.34,On Time
+349,452.66,29.64,Low,Rain,Van,4.95,17.51,On Time
+350,752.9,1.68,Low,Rain,Van,0.58,17.89,On Time
+351,606.25,26.08,Low,Rain,Van,5.27,21.37,On Time
+352,1028.51,17.57,Medium,Clear,Truck,7.35,37.79,Delayed
+353,792.14,13.44,High,Clear,Bike,5.09,40.65,Delayed
+354,199.71,21.9,Medium,Storm,Van,7.05,17.95,On Time
+355,89.33,14.86,Low,Clear,Van,5.93,9.73,On Time
+356,772.69,26.27,Low,Rain,Van,1.4,21.28,On Time
+357,36.68,27.07,Medium,Clear,Bike,7.27,11.62,On Time
+358,705.0,12.94,Medium,Rain,Truck,1.0,25.72,Delayed
+359,1128.58,8.67,High,Clear,Truck,4.5,47.08,Delayed
+360,692.69,17.97,Medium,Clear,Van,1.57,19.4,On Time
+361,468.86,27.41,High,Clear,Van,0.59,17.29,On Time
+362,773.73,6.71,Low,Rain,Bike,3.67,28.82,Delayed
+363,552.61,18.88,Medium,Rain,Van,2.71,19.94,On Time
+364,657.01,19.13,Low,Clear,Van,4.15,18.45,On Time
+365,1130.05,22.13,High,Clear,Van,4.83,42.29,Delayed
+366,466.39,4.38,Medium,Rain,Truck,0.83,16.86,On Time
+367,1153.62,21.62,Low,Clear,Van,1.42,24.74,Delayed
+368,1086.89,27.32,Low,Clear,Van,4.69,27.67,Delayed
+369,238.97,5.8,Low,Clear,Truck,3.07,10.36,On Time
+370,87.89,7.51,Medium,Clear,Bike,5.97,10.57,On Time
+371,125.43,29.16,Low,Clear,Van,5.39,11.13,On Time
+372,26.78,5.84,Medium,Clear,Van,6.84,8.95,On Time
+373,117.86,25.7,Low,Clear,Van,5.69,11.09,On Time
+374,821.19,15.02,Medium,Clear,Truck,3.72,28.83,Delayed
+375,90.07,7.79,High,Clear,Van,5.55,9.39,On Time
+376,386.18,26.19,High,Clear,Truck,2.57,19.99,On Time
+377,1014.63,13.64,High,Clear,Van,2.8,35.1,Delayed
+378,32.81,15.69,Low,Rain,Van,6.42,9.42,On Time
+379,978.29,11.1,Low,Clear,Truck,3.85,27.24,Delayed
+380,341.82,17.99,Medium,Clear,Bike,6.49,20.88,On Time
+381,146.21,5.32,Medium,Clear,Bike,6.67,12.64,On Time
+382,837.6,12.04,Medium,Clear,Van,6.93,27.23,Delayed
+383,756.59,29.1,Low,Clear,Bike,7.37,29.55,Delayed
+384,1053.58,8.11,Low,Clear,Bike,3.73,31.98,Delayed
+385,883.41,19.87,Low,Rain,Van,2.89,25.21,Delayed
+386,965.16,10.09,High,Clear,Van,4.87,35.63,Delayed
+387,342.03,23.32,Low,Storm,Van,3.28,14.92,On Time
+388,217.04,4.36,Medium,Clear,Truck,5.01,12.8,On Time
+389,901.98,29.11,Low,Clear,Van,5.79,24.83,Delayed
+390,969.17,13.89,Medium,Clear,Truck,5.66,34.47,Delayed
+391,1188.65,7.46,Low,Clear,Bike,3.31,34.49,Delayed
+392,498.08,2.67,High,Clear,Van,1.75,18.02,On Time
+393,449.56,5.51,High,Rain,Truck,3.73,25.1,Delayed
+394,932.81,15.83,Low,Clear,Van,1.57,20.45,On Time
+395,412.26,10.44,High,Storm,Van,7.18,28.1,Delayed
+396,1117.26,24.95,High,Rain,Van,3.09,45.91,Delayed
+397,1030.8,13.21,High,Clear,Bike,1.66,46.74,Delayed
+398,517.65,7.84,High,Clear,Van,0.69,18.05,On Time
+399,902.29,18.71,Low,Clear,Van,5.34,24.46,Delayed
+400,906.68,21.35,Medium,Clear,Truck,5.28,33.6,Delayed
+401,128.23,5.43,Low,Clear,Bike,3.05,7.89,On Time
+402,1083.55,5.44,Low,Clear,Truck,1.04,26.78,Delayed
+403,608.78,1.58,High,Clear,Truck,3.57,26.45,Delayed
+404,992.62,22.22,Low,Clear,Bike,2.83,30.45,Delayed
+405,387.46,20.08,Medium,Storm,Van,5.58,21.97,On Time
+406,1075.15,14.5,High,Rain,Truck,5.04,54.41,Delayed
+407,470.1,25.4,High,Storm,Truck,3.23,32.7,Delayed
+408,17.95,24.27,High,Clear,Van,2.13,5.29,On Time
+409,1086.93,17.77,Low,Clear,Van,7.91,29.81,Delayed
+410,114.09,26.11,Low,Clear,Van,3.91,9.34,On Time
+411,386.58,6.57,Medium,Clear,Van,5.66,16.49,On Time
+412,1140.32,3.8,Low,Clear,Bike,1.55,31.16,Delayed
+413,1140.98,8.46,Low,Rain,Van,4.14,30.68,Delayed
+414,690.26,2.18,Medium,Rain,Bike,0.71,27.32,Delayed
+415,760.05,16.17,High,Clear,Bike,4.29,38.19,Delayed
+416,540.89,28.13,Medium,Clear,Van,7.73,23.17,On Time
+417,355.39,1.66,Low,Clear,Van,3.38,11.35,On Time
+418,397.75,4.1,Medium,Clear,Van,0.79,11.32,On Time
+419,808.66,13.84,Low,Clear,Van,0.73,18.68,On Time
+420,904.09,28.05,Low,Clear,Van,3.41,22.67,On Time
+421,950.94,9.83,High,Clear,Bike,1.7,43.37,Delayed
+422,948.59,15.46,Medium,Storm,Van,0.68,35.82,Delayed
+423,113.99,1.73,High,Clear,Truck,6.17,11.1,On Time
+424,595.83,4.88,Low,Rain,Van,3.94,18.07,On Time
+425,73.78,29.61,High,Clear,Van,2.67,8.34,On Time
+426,661.69,28.97,Medium,Clear,Van,7.25,27.07,Delayed
+427,532.63,0.65,Medium,Clear,Truck,1.37,17.13,On Time
+428,1065.81,28.58,Medium,Clear,Bike,7.67,43.7,Delayed
+429,424.34,19.35,High,Clear,Van,2.85,18.39,On Time
+430,144.9,26.1,Medium,Rain,Van,7.16,13.09,On Time
+431,175.88,13.91,Medium,Rain,Van,5.02,11.79,On Time
+432,915.01,15.71,High,Clear,Bike,6.7,47.09,Delayed
+433,743.77,14.92,High,Clear,Van,7.88,33.01,Delayed
+434,125.84,20.17,Medium,Storm,Bike,2.66,11.81,On Time
+435,105.51,4.62,Medium,Clear,Van,7.71,11.23,On Time
+436,842.66,1.38,Medium,Clear,Van,3.42,23.61,On Time
+437,91.95,9.58,Low,Clear,Bike,3.39,7.07,On Time
+438,987.12,21.29,Medium,Rain,Truck,3.05,37.45,Delayed
+439,848.96,6.45,High,Storm,Bike,4.56,60.65,Delayed
+440,102.21,20.37,High,Clear,Truck,1.66,7.44,On Time
+441,106.38,29.11,Low,Rain,Van,4.65,10.05,On Time
+442,1184.03,3.27,Medium,Rain,Bike,4.56,48.85,Delayed
+443,452.25,20.34,Low,Clear,Bike,6.21,20.42,On Time
+444,447.92,13.59,High,Clear,Truck,6.75,26.33,Delayed
+445,976.3,26.11,High,Clear,Bike,3.8,46.92,Delayed
+446,1136.96,5.73,Medium,Storm,Bike,2.77,57.96,Delayed
+447,1183.27,20.93,High,Clear,Van,2.45,40.92,Delayed
+448,905.29,25.22,Medium,Rain,Van,1.96,29.19,Delayed
+449,454.63,28.37,Medium,Clear,Van,0.93,14.64,On Time
+450,104.78,20.66,Low,Rain,Bike,3.07,8.58,On Time
+451,933.69,15.17,Medium,Clear,Bike,2.53,33.82,Delayed
+452,672.29,18.73,Medium,Clear,Bike,7.75,31.44,Delayed
+453,511.95,26.13,Medium,Rain,Bike,4.68,27.11,Delayed
+454,1088.09,17.33,Medium,Rain,Van,3.1,33.6,Delayed
+455,137.88,1.4,High,Rain,Van,4.85,10.69,On Time
+456,593.69,27.96,Low,Clear,Bike,1.54,19.73,On Time
+457,18.57,20.84,Medium,Rain,Van,3.83,6.53,On Time
+458,565.05,20.46,Medium,Clear,Van,5.2,21.54,On Time
+459,72.28,6.86,Medium,Clear,Truck,4.17,7.41,On Time
+460,146.99,19.94,Medium,Clear,Truck,3.51,10.17,On Time
+461,145.44,12.12,Low,Clear,Truck,7.95,13.43,On Time
+462,780.81,19.71,Low,Clear,Bike,7.1,28.9,Delayed
+463,896.52,3.64,Medium,Storm,Bike,5.18,48.65,Delayed
+464,702.13,19.91,Medium,Clear,Van,4.77,23.11,On Time
+465,1154.8,29.98,Low,Rain,Bike,5.15,43.03,Delayed
+466,452.97,1.92,Medium,Clear,Van,2.01,13.29,On Time
+467,346.43,29.33,Medium,Clear,Truck,3.46,16.01,On Time
+468,1042.98,12.5,Medium,Clear,Truck,0.8,32.23,Delayed
+469,272.2,26.19,High,Storm,Truck,4.07,22.51,On Time
+470,1156.05,23.58,Low,Rain,Van,4.57,31.93,Delayed
+471,19.52,17.23,Low,Storm,Van,2.21,5.21,On Time
+472,1164.01,22.28,High,Storm,Van,7.73,65.16,Delayed
+473,56.58,26.42,Medium,Clear,Bike,7.32,13.39,On Time
+474,1069.92,12.42,Medium,Clear,Van,5.92,32.64,Delayed
+475,635.6,10.15,High,Rain,Bike,4.5,38.05,Delayed
+476,1191.59,20.19,High,Clear,Van,7.02,45.49,Delayed
+477,93.19,24.33,High,Clear,Van,1.48,6.74,On Time
+478,666.86,22.99,Medium,Clear,Van,6.43,24.46,Delayed
+479,1163.32,24.04,Medium,Clear,Truck,1.44,36.73,Delayed
+480,630.1,13.35,Medium,Clear,Van,6.46,22.31,On Time
+481,757.13,24.63,Low,Clear,Truck,2.57,22.28,On Time
+482,836.42,4.05,Medium,Clear,Bike,7.08,34.74,Delayed
+483,548.18,16.56,Low,Clear,Van,7.58,20.05,On Time
+484,754.93,0.67,High,Clear,Van,1.62,25.8,Delayed
+485,703.26,10.08,Medium,Clear,Van,3.97,21.91,On Time
+486,1081.88,11.31,Medium,Rain,Truck,7.86,44.87,Delayed
+487,59.31,12.19,Medium,Clear,Bike,4.13,7.7,On Time
+488,340.75,21.02,Low,Clear,Van,6.98,15.26,On Time
+489,1140.74,11.96,Low,Rain,Van,4.92,32.17,Delayed
+490,1068.87,13.74,Medium,Clear,Truck,3.31,35.11,Delayed
+491,549.51,7.51,Low,Clear,Bike,2.64,17.87,On Time
+492,746.06,11.51,Medium,Rain,Truck,2.02,27.86,Delayed
+493,336.47,7.2,High,Clear,Van,6.21,19.45,On Time
+494,229.8,2.66,High,Rain,Bike,3.4,15.34,On Time
+495,559.12,18.3,Medium,Rain,Van,4.33,21.53,On Time
+496,427.26,20.21,Low,Rain,Van,4.19,16.15,On Time
+497,702.47,18.77,High,Clear,Van,4.83,28.92,Delayed
+498,97.89,14.17,High,Clear,Truck,6.99,13.23,On Time
+499,1169.4,11.7,Low,Clear,Van,7.86,31.96,Delayed
+500,1183.52,25.97,Medium,Clear,Van,3.56,33.79,Delayed
+501,839.3,15.81,Low,Clear,Van,6.71,23.71,On Time
+502,645.64,14.64,High,Clear,Bike,6.23,35.17,Delayed
+503,374.89,1.26,High,Clear,Bike,4.8,21.68,On Time
+504,977.49,10.57,Low,Clear,Van,7.67,28.32,Delayed
+505,823.25,11.72,High,Clear,Van,2.0,28.19,Delayed
+506,199.33,12.27,Medium,Clear,Bike,1.32,10.13,On Time
+507,1093.56,17.62,High,Rain,Van,6.9,48.39,Delayed
+508,987.93,16.24,Medium,Clear,Van,3.79,28.96,Delayed
+509,1140.01,18.43,High,Clear,Bike,6.85,56.77,Delayed
+510,872.23,23.06,Low,Storm,Van,7.2,34.02,Delayed
+511,738.03,24.48,Low,Clear,Bike,0.97,22.75,On Time
+512,504.8,21.68,Low,Clear,Truck,7.13,21.41,On Time
+513,1119.61,28.69,High,Clear,Truck,3.86,49.11,Delayed
+514,1039.95,1.04,High,Rain,Van,4.33,42.48,Delayed
+515,59.04,6.28,High,Clear,Bike,5.2,8.86,On Time
+516,36.51,0.72,High,Clear,Truck,7.45,9.08,On Time
+517,454.87,19.6,Low,Clear,Truck,0.64,13.73,On Time
+518,973.61,26.99,Medium,Rain,Truck,4.08,39.27,Delayed
+519,1184.79,7.68,Low,Clear,Bike,5.66,36.41,Delayed
+520,184.75,27.85,Low,Clear,Van,5.92,12.24,On Time
+521,714.99,2.28,Low,Rain,Truck,5.69,25.33,Delayed
+522,460.16,28.07,Medium,Clear,Van,1.51,14.47,On Time
+523,1164.05,10.87,Low,Rain,Van,2.75,29.11,Delayed
+524,1011.33,3.49,Low,Clear,Van,3.19,22.29,On Time
+525,1006.8,14.83,Low,Rain,Van,6.53,30.05,Delayed
+526,565.09,8.07,Low,Clear,Bike,2.59,17.99,On Time
+527,500.71,8.9,High,Rain,Van,2.08,20.83,On Time
+528,331.72,9.57,High,Storm,Bike,7.68,31.72,Delayed
+529,72.37,24.19,High,Clear,Van,0.57,6.32,On Time
+530,1038.34,16.41,Medium,Clear,Bike,7.98,42.35,Delayed
+531,976.42,9.68,Low,Clear,Van,5.58,25.24,Delayed
+532,1199.66,18.5,High,Clear,Bike,6.71,59.38,Delayed
+533,1195.98,21.63,Low,Clear,Van,2.71,27.78,Delayed
+534,668.74,8.54,Low,Clear,Truck,0.61,16.74,On Time
+535,923.94,12.7,Low,Clear,Bike,6.03,31.69,Delayed
+536,1134.0,4.1,Low,Clear,Bike,6.76,36.16,Delayed
+537,1020.33,5.84,Low,Clear,Bike,6.05,32.36,Delayed
+538,300.58,20.59,Medium,Rain,Truck,1.57,14.4,On Time
+539,543.4,5.85,Medium,Clear,Van,6.15,20.61,On Time
+540,159.35,15.99,Low,Clear,Van,6.27,12.74,On Time
+541,1145.09,21.42,Low,Clear,Bike,5.44,36.18,Delayed
+542,729.38,3.65,High,Clear,Van,6.25,29.99,Delayed
+543,278.23,17.24,Low,Clear,Truck,6.84,15.2,On Time
+544,807.68,8.07,Low,Clear,Truck,5.1,25.09,Delayed
+545,743.66,28.91,High,Clear,Van,1.16,26.27,Delayed
+546,433.0,14.76,Low,Rain,Bike,4.16,18.44,On Time
+547,140.7,24.28,Low,Clear,Bike,1.08,7.15,On Time
+548,807.53,16.73,Medium,Rain,Bike,3.56,35.63,Delayed
+549,626.77,1.78,Low,Rain,Bike,3.55,22.81,On Time
+550,927.92,19.18,Medium,Rain,Bike,1.0,37.98,Delayed
+551,626.6,28.57,High,Storm,Bike,3.12,47.09,Delayed
+552,1023.36,18.25,Low,Clear,Van,1.33,22.7,On Time
+553,664.53,24.67,Medium,Clear,Truck,6.56,28.8,Delayed
+554,675.32,26.58,Medium,Rain,Van,7.61,29.0,Delayed
+555,1052.6,7.23,Low,Clear,Truck,1.04,25.4,Delayed
+556,487.16,6.76,Medium,Clear,Van,7.66,20.95,On Time
+557,165.15,18.52,Low,Rain,Bike,4.42,11.46,On Time
+558,39.4,12.63,Medium,Rain,Van,2.75,6.27,On Time
+559,907.39,25.28,Low,Storm,Bike,1.08,39.79,Delayed
+560,746.27,27.05,Medium,Storm,Van,4.25,33.74,Delayed
+561,846.38,10.93,Low,Rain,Van,6.46,25.69,Delayed
+562,259.49,7.49,High,Clear,Truck,5.8,16.55,On Time
+563,167.96,23.53,Low,Rain,Bike,0.88,9.36,On Time
+564,22.38,8.61,Medium,Clear,Bike,1.05,3.35,On Time
+565,423.95,24.77,Medium,Clear,Truck,3.52,18.32,On Time
+566,709.95,13.0,Medium,Rain,Bike,2.71,31.23,Delayed
+567,473.73,20.19,Medium,Clear,Van,2.24,15.97,On Time
+568,527.78,3.32,Medium,Clear,Van,2.61,16.01,On Time
+569,1085.47,18.9,High,Clear,Truck,6.53,49.14,Delayed
+570,421.17,13.83,High,Rain,Truck,7.47,27.77,Delayed
+571,619.22,17.8,Low,Clear,Truck,3.54,20.15,On Time
+572,941.47,5.46,Medium,Rain,Bike,7.3,43.63,Delayed
+573,478.87,22.24,High,Clear,Truck,2.91,23.3,On Time
+574,748.39,25.95,High,Rain,Van,4.07,34.37,Delayed
+575,1035.52,6.89,High,Rain,Van,2.2,40.6,Delayed
+576,1139.68,3.32,Medium,Clear,Bike,5.3,41.75,Delayed
+577,180.75,1.2,Low,Clear,Van,7.84,11.84,On Time
+578,1112.27,19.44,Medium,Clear,Truck,5.03,37.99,Delayed
+579,593.08,18.41,Medium,Storm,Truck,3.18,30.86,Delayed
+580,313.6,16.63,Medium,Rain,Van,5.36,16.69,On Time
+581,553.67,7.34,Medium,Storm,Bike,1.42,29.22,Delayed
+582,1176.14,12.03,High,Clear,Van,7.16,44.86,Delayed
+583,593.68,18.04,Medium,Rain,Truck,4.27,25.79,Delayed
+584,397.86,15.15,High,Rain,Van,3.87,20.14,On Time
+585,761.91,29.64,Medium,Rain,Van,4.89,27.88,Delayed
+586,291.97,4.52,Low,Storm,Bike,5.19,17.67,On Time
+587,95.66,21.01,Medium,Clear,Van,1.04,5.8,On Time
+588,159.01,12.43,High,Clear,Van,5.62,12.7,On Time
+589,158.01,13.13,Low,Rain,Truck,2.31,8.6,On Time
+590,186.52,21.67,Low,Rain,Van,5.85,11.97,On Time
+591,170.9,20.93,High,Clear,Van,6.67,15.07,On Time
+592,770.85,29.74,Low,Clear,Van,6.53,24.03,Delayed
+593,222.35,4.29,Medium,Clear,Bike,4.64,13.03,On Time
+594,418.07,3.57,Medium,Clear,Truck,4.4,17.29,On Time
+595,1076.66,21.87,Medium,Clear,Van,1.57,28.53,Delayed
+596,571.38,17.56,Medium,Rain,Van,6.32,24.11,Delayed
+597,802.73,8.59,Low,Rain,Van,2.54,21.64,On Time
+598,210.92,2.84,Medium,Clear,Van,4.23,9.38,On Time
+599,234.79,3.03,Medium,Clear,Van,2.63,8.94,On Time
+600,53.84,26.88,Medium,Clear,Van,1.5,5.75,On Time
+601,206.88,6.16,Low,Clear,Bike,5.22,12.01,On Time
+602,337.92,10.04,Medium,Rain,Van,0.91,12.35,On Time
+603,216.53,7.19,Low,Storm,Bike,6.11,15.63,On Time
+604,111.0,10.97,Low,Clear,Van,2.88,6.53,On Time
+605,149.16,2.55,Low,Rain,Bike,0.5,5.83,On Time
+606,555.63,15.81,Low,Rain,Van,4.33,18.08,On Time
+607,251.57,2.49,High,Rain,Truck,0.85,12.84,On Time
+608,440.3,24.11,Low,Clear,Truck,2.57,15.67,On Time
+609,606.58,7.39,High,Storm,Van,5.8,35.14,Delayed
+610,830.02,16.43,High,Clear,Van,0.97,28.65,Delayed
+611,51.98,26.46,Medium,Clear,Bike,6.8,10.69,On Time
+612,960.3,19.7,Low,Clear,Van,0.53,20.29,On Time
+613,755.34,16.22,Medium,Clear,Truck,2.35,25.46,Delayed
+614,102.7,10.07,High,Clear,Bike,6.06,12.98,On Time
+615,1048.93,10.32,Medium,Clear,Van,2.87,28.4,Delayed
+616,1105.44,20.25,Low,Clear,Truck,1.26,27.34,Delayed
+617,77.99,29.83,Medium,Rain,Truck,3.2,8.14,On Time
+618,335.87,20.02,High,Rain,Bike,2.53,21.61,On Time
+619,968.41,16.95,High,Clear,Van,6.82,38.83,Delayed
+620,899.17,22.05,Low,Rain,Bike,2.85,32.25,Delayed
+621,225.5,14.22,Medium,Rain,Bike,6.42,16.93,On Time
+622,255.17,2.27,Low,Rain,Truck,7.19,15.62,On Time
+623,447.71,17.09,Low,Clear,Truck,3.75,15.8,On Time
+624,584.0,28.75,High,Rain,Truck,7.32,36.51,Delayed
+625,743.81,5.67,Low,Storm,Bike,3.33,32.58,Delayed
+626,445.85,20.86,Low,Rain,Truck,7.73,21.6,On Time
+627,557.73,6.43,Low,Clear,Van,1.17,11.92,On Time
+628,898.23,16.31,High,Clear,Van,5.65,35.04,Delayed
+629,48.84,3.35,High,Rain,Van,4.2,7.19,On Time
+630,306.66,13.79,Medium,Clear,Bike,3.41,15.15,On Time
+631,857.45,22.81,High,Clear,Truck,5.25,39.86,Delayed
+632,1074.77,10.75,Low,Clear,Van,5.78,26.72,Delayed
+633,616.45,20.11,Medium,Rain,Bike,0.53,25.71,Delayed
+634,640.88,23.97,Medium,Rain,Bike,1.75,27.48,Delayed
+635,133.07,27.85,Low,Clear,Bike,5.85,13.09,On Time
+636,539.66,7.42,Medium,Storm,Bike,5.5,32.89,Delayed
+637,641.48,12.28,High,Clear,Van,7.75,28.93,Delayed
+638,294.75,5.0,Low,Rain,Truck,6.21,16.11,On Time
+639,326.75,29.78,Low,Rain,Bike,7.63,20.0,On Time
+640,455.85,27.85,Low,Rain,Bike,5.77,21.84,On Time
+641,28.99,16.43,Low,Storm,Van,2.74,5.32,On Time
+642,389.88,25.34,High,Clear,Truck,1.29,18.72,On Time
+643,257.68,15.87,Medium,Rain,Van,6.36,15.74,On Time
+644,396.36,18.9,Medium,Clear,Van,5.33,17.22,On Time
+645,148.12,3.13,High,Rain,Van,0.86,8.68,On Time
+646,1069.18,22.78,Low,Rain,Bike,3.2,36.34,Delayed
+647,714.34,4.27,Medium,Rain,Bike,7.68,35.59,Delayed
+648,816.53,24.87,Medium,Clear,Van,4.25,25.52,Delayed
+649,948.06,23.57,Medium,Rain,Van,3.75,31.69,Delayed
+650,600.64,21.41,High,Clear,Van,3.93,24.53,Delayed
+651,108.87,1.57,High,Clear,Van,2.07,6.04,On Time
+652,646.84,9.44,Medium,Rain,Van,3.27,23.16,On Time
+653,706.28,8.26,High,Clear,Bike,3.27,34.78,Delayed
+654,895.8,11.12,Low,Rain,Van,0.89,21.95,On Time
+655,520.83,3.09,Low,Clear,Bike,6.26,21.2,On Time
+656,157.46,28.14,Low,Clear,Bike,3.62,10.05,On Time
+657,344.11,16.84,Low,Rain,Van,6.67,15.71,On Time
+658,438.88,9.51,Medium,Clear,Truck,6.88,19.74,On Time
+659,776.87,12.21,Medium,Clear,Truck,2.09,25.3,Delayed
+660,687.08,13.69,High,Rain,Van,5.43,32.1,Delayed
+661,430.54,18.22,Medium,Clear,Bike,4.04,20.0,On Time
+662,1183.89,15.71,Medium,Rain,Bike,7.1,52.96,Delayed
+663,728.9,27.62,Low,Clear,Truck,2.12,20.82,On Time
+664,288.49,15.16,Low,Rain,Van,5.58,14.37,On Time
+665,126.63,29.77,Medium,Rain,Van,5.06,11.95,On Time
+666,187.67,25.62,Medium,Rain,Truck,2.71,12.26,On Time
+667,298.92,6.65,High,Clear,Van,1.52,11.16,On Time
+668,197.01,27.95,Low,Rain,Truck,5.39,13.93,On Time
+669,227.95,3.93,Low,Rain,Bike,6.04,13.46,On Time
+670,345.69,24.61,Medium,Rain,Van,2.87,14.88,On Time
+671,212.18,11.73,Low,Clear,Truck,5.34,12.26,On Time
+672,1076.63,26.4,Low,Rain,Bike,3.46,38.28,Delayed
+673,100.88,26.11,Medium,Rain,Van,5.85,11.21,On Time
+674,631.79,24.27,Low,Clear,Van,1.99,16.42,On Time
+675,495.42,23.81,Medium,Clear,Truck,7.18,23.08,On Time
+676,1178.94,9.49,Low,Rain,Bike,2.66,39.67,Delayed
+677,138.89,2.89,Low,Clear,Van,3.26,6.91,On Time
+678,480.44,12.39,Medium,Storm,Bike,0.94,26.59,Delayed
+679,1163.52,5.62,High,Rain,Van,1.34,44.01,Delayed
+680,1039.28,21.0,Medium,Rain,Bike,4.37,45.0,Delayed
+681,981.4,10.71,High,Clear,Bike,2.51,44.88,Delayed
+682,313.19,29.28,Low,Clear,Van,6.77,16.24,On Time
+683,209.21,19.41,High,Storm,Truck,0.61,14.73,On Time
+684,804.03,24.76,Low,Clear,Bike,3.34,26.74,Delayed
+685,1115.6,4.41,Medium,Rain,Bike,3.03,45.21,Delayed
+686,670.33,25.93,Medium,Clear,Truck,0.64,21.35,On Time
+687,688.08,27.72,High,Clear,Van,1.43,25.21,Delayed
+688,339.58,14.87,Medium,Clear,Truck,3.6,14.63,On Time
+689,924.54,18.38,Low,Clear,Bike,4.2,29.8,Delayed
+690,228.52,23.06,Low,Storm,Van,3.53,12.17,On Time
+691,391.8,5.66,High,Clear,Bike,4.48,22.72,On Time
+692,513.4,15.33,Medium,Clear,Bike,4.96,23.18,On Time
+693,611.59,12.26,High,Clear,Van,0.57,21.0,On Time
+694,294.68,4.82,Low,Clear,Van,3.98,11.05,On Time
+695,142.23,11.34,Low,Clear,Truck,7.73,13.28,On Time
+696,734.69,2.51,Low,Rain,Van,4.39,21.3,On Time
+697,349.91,1.26,High,Clear,Van,5.58,16.9,On Time
+698,699.58,4.49,Medium,Clear,Van,2.84,19.21,On Time
+699,189.46,28.91,High,Clear,Truck,6.3,16.29,On Time
+700,579.96,16.71,Low,Storm,Bike,6.3,30.63,Delayed
+701,641.44,28.99,Medium,Clear,Bike,4.41,27.83,Delayed
+702,66.93,13.26,Medium,Clear,Van,7.82,11.23,On Time
+703,407.24,9.7,Low,Rain,Van,1.44,12.27,On Time
+704,165.63,15.43,High,Clear,Bike,0.63,9.46,On Time
+705,80.73,13.47,High,Clear,Truck,6.28,11.32,On Time
+706,1188.0,3.62,High,Clear,Bike,6.55,57.93,Delayed
+707,390.21,19.4,Medium,Rain,Truck,1.4,16.87,On Time
+708,972.8,6.87,Low,Clear,Bike,2.49,28.33,Delayed
+709,309.3,18.78,Low,Rain,Van,0.63,9.45,On Time
+710,819.4,19.68,High,Rain,Truck,2.7,40.66,Delayed
+711,913.47,4.98,Low,Clear,Bike,6.3,30.11,Delayed
+712,716.79,2.31,Medium,Clear,Truck,4.38,25.21,Delayed
+713,568.53,23.53,Medium,Clear,Van,3.11,19.29,On Time
+714,497.15,14.06,Medium,Rain,Truck,3.29,21.55,On Time
+715,421.9,2.22,High,Clear,Van,0.51,13.8,On Time
+716,1115.79,29.85,Low,Clear,Van,2.75,27.31,Delayed
+717,997.59,2.2,Low,Clear,Bike,5.35,31.63,Delayed
+718,1158.21,21.0,Low,Storm,Van,7.81,42.18,Delayed
+719,153.54,29.52,Medium,Clear,Bike,6.85,14.79,On Time
+720,878.39,7.56,Low,Storm,Bike,0.68,36.12,Delayed
+721,1126.32,4.7,Low,Clear,Bike,7.24,37.63,Delayed
+722,221.57,4.08,High,Clear,Van,6.37,13.86,On Time
+723,84.46,9.45,High,Clear,Truck,6.35,11.72,On Time
+724,890.64,3.48,Low,Clear,Bike,3.93,28.17,Delayed
+725,691.5,20.92,Medium,Clear,Bike,3.49,27.46,Delayed
+726,1010.99,2.34,High,Clear,Van,2.77,34.45,Delayed
+727,172.03,15.53,Low,Storm,Bike,0.99,9.33,On Time
+728,955.34,29.9,Low,Rain,Bike,2.21,33.6,Delayed
+729,245.94,24.51,Low,Rain,Bike,2.35,12.53,On Time
+730,200.57,18.65,Medium,Clear,Truck,4.13,12.52,On Time
+731,201.3,9.53,Low,Clear,Truck,6.11,12.89,On Time
+732,978.42,18.9,High,Clear,Van,4.05,35.84,Delayed
+733,799.91,16.05,Medium,Rain,Van,0.93,23.62,On Time
+734,630.06,13.07,Medium,Storm,Van,7.68,31.75,Delayed
+735,433.8,4.36,Low,Clear,Van,7.57,16.95,On Time
+736,1053.25,26.65,Medium,Clear,Van,6.39,33.58,Delayed
+737,473.97,13.77,Medium,Clear,Van,7.93,20.64,On Time
+738,980.84,6.24,High,Clear,Bike,4.58,47.01,Delayed
+739,529.77,11.35,High,Clear,Bike,7.72,32.46,Delayed
+740,455.45,12.72,Medium,Rain,Van,1.07,15.46,On Time
+741,557.9,24.91,High,Rain,Truck,3.24,30.36,Delayed
+742,365.15,22.14,High,Clear,Van,2.19,15.78,On Time
+743,898.39,23.19,High,Clear,Truck,1.97,38.01,Delayed
+744,605.75,0.83,Low,Storm,Truck,1.56,24.15,Delayed
+745,282.49,12.78,Low,Clear,Bike,5.17,14.16,On Time
+746,1079.99,14.7,Low,Clear,Van,6.36,28.16,Delayed
+747,463.75,1.07,Medium,Clear,Van,4.84,16.22,On Time
+748,654.55,8.16,Medium,Clear,Truck,1.6,21.98,On Time
+749,1088.23,22.93,Medium,Clear,Truck,6.58,40.62,Delayed
+750,750.96,4.54,High,Rain,Van,5.27,33.63,Delayed
+751,144.69,16.29,High,Clear,Bike,3.41,11.78,On Time
+752,1128.1,6.85,High,Clear,Truck,5.56,48.91,Delayed
+753,755.11,0.86,Low,Rain,Bike,2.45,24.54,Delayed
+754,405.21,7.62,Medium,Clear,Truck,3.09,16.33,On Time
+755,171.43,29.29,Low,Rain,Truck,7.38,15.27,On Time
+756,953.86,24.15,Low,Rain,Van,2.68,26.23,Delayed
+757,745.99,28.81,Low,Clear,Van,4.02,20.53,On Time
+758,642.49,14.89,Low,Rain,Van,7.18,22.92,On Time
+759,1073.2,3.74,Medium,Clear,Van,5.81,31.29,Delayed
+760,947.37,16.66,High,Storm,Van,0.97,47.98,Delayed
+761,186.25,13.9,Low,Clear,Truck,1.6,7.66,On Time
+762,377.51,25.41,Medium,Storm,Truck,0.56,20.77,On Time
+763,301.94,3.39,Medium,Rain,Truck,5.23,16.58,On Time
+764,894.02,14.9,Low,Clear,Bike,3.86,27.76,Delayed
+765,45.07,4.93,Medium,Clear,Truck,1.51,4.09,On Time
+766,686.02,10.08,Low,Storm,Van,7.68,28.35,Delayed
+767,916.14,22.25,Medium,Rain,Bike,4.47,39.83,Delayed
+768,1052.73,14.54,Medium,Clear,Bike,2.31,38.17,Delayed
+769,413.79,11.59,Low,Rain,Bike,4.25,18.7,On Time
+770,986.4,12.14,Low,Clear,Truck,5.6,29.76,Delayed
+771,137.2,14.05,Medium,Clear,Van,1.07,6.39,On Time
+772,1016.51,23.66,High,Clear,Van,2.56,35.57,Delayed
+773,157.35,26.82,Low,Clear,Bike,6.55,13.39,On Time
+774,479.76,28.68,Medium,Rain,Van,3.95,20.49,On Time
+775,957.77,23.71,Medium,Clear,Bike,4.6,36.9,Delayed
+776,184.15,9.8,High,Rain,Van,3.75,10.83,On Time
+777,278.96,20.8,High,Clear,Van,0.83,11.83,On Time
+778,868.09,13.41,Medium,Clear,Bike,1.74,30.87,Delayed
+779,865.44,8.01,Medium,Clear,Truck,3.84,29.59,Delayed
+780,771.17,25.31,High,Clear,Bike,2.07,37.59,Delayed
+781,834.27,1.63,Medium,Clear,Van,0.87,21.28,On Time
+782,653.56,27.1,Low,Clear,Van,6.83,22.01,On Time
+783,305.9,14.11,Low,Clear,Van,7.86,16.15,On Time
+784,418.11,19.3,High,Clear,Bike,6.45,25.66,Delayed
+785,222.01,19.95,High,Clear,Bike,6.9,19.0,On Time
+786,1090.6,26.91,Low,Clear,Truck,2.31,30.01,Delayed
+787,702.15,19.28,Medium,Rain,Bike,7.7,35.44,Delayed
+788,484.02,18.61,Medium,Storm,Truck,1.98,24.4,Delayed
+789,557.1,2.47,Low,Clear,Truck,7.64,20.84,On Time
+790,1137.0,15.79,High,Clear,Bike,7.96,57.27,Delayed
+791,188.25,4.93,Low,Clear,Bike,5.84,12.32,On Time
+792,705.54,22.25,Low,Storm,Van,7.86,30.07,Delayed
+793,609.54,15.61,Medium,Clear,Truck,4.77,23.52,On Time
+794,735.69,20.57,Medium,Clear,Truck,2.45,25.23,Delayed
+795,26.64,1.73,Low,Clear,Van,3.78,5.96,On Time
+796,1047.19,3.0,Medium,Clear,Truck,4.95,35.29,Delayed
+797,1118.88,21.63,Medium,Clear,Bike,1.05,38.66,Delayed
+798,680.33,2.63,Low,Rain,Truck,5.17,24.11,Delayed
+799,837.5,2.6,Low,Clear,Truck,7.86,28.33,Delayed
+800,1107.39,0.86,Medium,Rain,Bike,1.93,43.34,Delayed
+801,850.15,28.72,Low,Clear,Bike,6.44,31.65,Delayed
+802,187.28,22.26,High,Clear,Bike,7.31,18.0,On Time
+803,693.66,10.92,High,Storm,Bike,7.58,53.84,Delayed
+804,730.02,9.25,High,Clear,Truck,7.7,37.73,Delayed
+805,511.84,10.82,Low,Rain,Van,4.41,16.7,On Time
+806,885.05,23.35,High,Clear,Bike,7.83,47.4,Delayed
+807,1121.57,20.01,Medium,Clear,Van,6.18,33.65,Delayed
+808,1111.05,5.96,Low,Storm,Truck,1.71,41.65,Delayed
+809,543.75,5.64,Low,Clear,Van,4.08,16.26,On Time
+810,140.32,3.4,Low,Rain,Van,5.89,11.0,On Time
+811,1181.89,19.98,Medium,Clear,Bike,2.36,42.5,Delayed
+812,1007.48,23.05,Medium,Rain,Truck,5.3,40.97,Delayed
+813,153.97,8.32,Low,Clear,Truck,5.5,10.4,On Time
+814,1105.41,1.12,Medium,Clear,Bike,1.72,36.52,Delayed
+815,1044.53,2.92,Low,Rain,Bike,4.74,37.71,Delayed
+816,625.01,29.05,Medium,Storm,Bike,6.29,39.9,Delayed
+817,711.57,9.22,Medium,Storm,Bike,4.24,39.94,Delayed
+818,481.81,23.19,High,Rain,Van,0.59,21.29,On Time
+819,70.44,18.93,High,Rain,Truck,0.57,5.67,On Time
+820,405.56,11.77,Medium,Clear,Van,3.18,14.54,On Time
+821,964.41,6.57,Medium,Clear,Truck,7.45,35.68,Delayed
+822,10.54,4.08,Medium,Clear,Van,2.22,4.11,On Time
+823,403.53,18.64,High,Clear,Van,5.26,19.95,On Time
+824,480.81,23.35,Low,Clear,Van,2.17,13.05,On Time
+825,647.19,19.5,Low,Clear,Bike,2.91,21.69,On Time
+826,1104.23,16.14,Low,Clear,Van,6.86,29.75,Delayed
+827,418.88,1.74,Medium,Rain,Van,5.97,18.29,On Time
+828,419.61,29.07,Medium,Clear,Bike,1.22,18.05,On Time
+829,886.31,24.06,High,Clear,Van,3.72,32.98,Delayed
+830,545.4,9.14,Low,Clear,Van,0.72,12.35,On Time
+831,273.4,29.41,Medium,Rain,Truck,4.11,16.09,On Time
+832,545.67,18.26,High,Rain,Van,5.47,27.76,Delayed
+833,173.32,17.68,High,Rain,Truck,1.39,11.37,On Time
+834,215.78,22.57,Medium,Clear,Van,2.67,10.72,On Time
+835,600.55,24.45,Medium,Clear,Truck,3.48,23.66,On Time
+836,505.62,19.87,Low,Clear,Van,7.4,19.53,On Time
+837,1098.24,4.28,High,Clear,Truck,7.95,50.1,Delayed
+838,438.06,10.48,Low,Clear,Van,0.84,10.14,On Time
+839,698.8,27.88,High,Clear,Van,6.21,30.61,Delayed
+840,760.56,7.13,Medium,Clear,Van,3.29,21.88,On Time
+841,20.65,11.48,Medium,Storm,Van,3.44,5.91,On Time
+842,797.93,13.25,Low,Storm,Bike,6.16,38.72,Delayed
+843,217.75,13.46,Medium,Clear,Bike,7.39,15.78,On Time
+844,1153.48,18.58,Medium,Clear,Bike,7.63,45.18,Delayed
+845,182.65,28.32,Low,Clear,Truck,4.83,11.82,On Time
+846,500.48,7.6,Medium,Clear,Bike,3.18,20.52,On Time
+847,106.99,4.08,High,Storm,Bike,6.41,13.92,On Time
+848,1196.26,6.33,Medium,Clear,Van,2.38,31.08,Delayed
+849,605.12,26.66,Medium,Rain,Van,4.73,24.99,Delayed
+850,716.49,19.55,Low,Clear,Van,3.19,19.29,On Time
+851,85.16,8.93,Medium,Storm,Bike,5.42,12.05,On Time
+852,901.2,24.57,Low,Clear,Truck,2.3,25.49,Delayed
+853,255.84,25.91,Medium,Rain,Truck,1.94,13.96,On Time
+854,1078.17,25.47,High,Clear,Truck,7.39,50.0,Delayed
+855,250.14,27.61,Medium,Rain,Van,1.26,10.83,On Time
+856,232.87,7.94,Low,Clear,Truck,4.29,9.73,On Time
+857,48.68,22.77,Medium,Clear,Bike,2.16,7.1,On Time
+858,569.12,14.09,Medium,Storm,Bike,0.79,31.05,Delayed
+859,679.99,25.34,Medium,Storm,Bike,0.77,36.21,Delayed
+860,83.52,21.99,High,Rain,Van,1.81,7.42,On Time
+861,931.76,23.41,High,Rain,Van,7.0,42.71,Delayed
+862,546.68,19.86,Medium,Rain,Van,2.62,20.02,On Time
+863,631.65,5.73,Medium,Clear,Bike,7.63,29.39,Delayed
+864,531.71,16.58,Low,Clear,Van,4.86,15.98,On Time
+865,483.91,29.55,Low,Clear,Van,3.77,16.14,On Time
+866,673.77,28.15,Medium,Rain,Van,4.85,25.98,Delayed
+867,190.51,1.77,Medium,Clear,Van,4.38,9.91,On Time
+868,222.4,5.36,Medium,Clear,Bike,6.19,14.8,On Time
+869,1034.83,4.39,Medium,Clear,Truck,2.62,32.62,Delayed
+870,1135.61,21.92,Low,Rain,Van,3.15,30.14,Delayed
+871,451.1,24.62,Medium,Clear,Bike,7.21,24.17,Delayed
+872,328.54,6.8,Low,Clear,Bike,7.6,17.84,On Time
+873,774.58,15.42,Low,Clear,Van,7.19,23.72,On Time
+874,493.44,25.3,High,Clear,Truck,3.65,25.06,Delayed
+875,35.34,22.12,Low,Clear,Van,6.35,9.13,On Time
+876,191.6,16.5,Medium,Rain,Bike,4.07,13.24,On Time
+877,860.59,17.92,Low,Rain,Truck,4.23,29.61,Delayed
+878,792.41,15.5,High,Rain,Van,2.04,32.55,Delayed
+879,37.38,9.28,Medium,Clear,Van,4.93,7.85,On Time
+880,270.26,17.17,Low,Rain,Van,1.9,10.94,On Time
+881,281.13,20.82,Medium,Clear,Bike,2.99,14.96,On Time
+882,807.91,26.26,Medium,Clear,Van,6.91,28.42,Delayed
+883,28.55,19.27,High,Rain,Van,2.05,5.35,On Time
+884,129.41,22.95,Low,Clear,Truck,1.03,5.47,On Time
+885,960.9,5.22,High,Clear,Van,1.02,31.47,Delayed
+886,218.36,14.12,High,Rain,Van,7.56,17.31,On Time
+887,785.03,0.78,High,Clear,Van,4.3,29.35,Delayed
+888,289.63,7.78,Medium,Rain,Truck,3.57,14.58,On Time
+889,123.83,21.93,Medium,Clear,Truck,6.58,12.61,On Time
+890,295.59,29.76,Medium,Rain,Van,6.77,17.16,On Time
+891,868.11,3.43,High,Clear,Van,2.99,30.1,Delayed
+892,1027.56,12.34,Medium,Clear,Van,5.7,31.28,Delayed
+893,997.11,24.1,Medium,Rain,Van,6.28,36.73,Delayed
+894,479.63,6.52,Medium,Clear,Bike,5.41,21.87,On Time
+895,803.36,16.88,Medium,Clear,Van,1.64,22.41,On Time
+896,249.96,22.13,High,Clear,Bike,7.07,20.73,On Time
+897,355.31,18.67,Low,Clear,Truck,4.54,14.52,On Time
+898,1076.12,6.05,High,Clear,Van,2.62,36.9,Delayed
+899,20.54,10.98,Medium,Clear,Truck,3.69,5.77,On Time
+900,107.18,23.62,High,Storm,Van,0.78,9.1,On Time
+901,253.42,16.85,Medium,Clear,Van,1.46,9.64,On Time
+902,36.71,0.65,Medium,Clear,Van,6.24,8.28,On Time
+903,221.82,22.95,High,Clear,Bike,0.5,12.19,On Time
+904,701.73,1.54,Low,Clear,Van,3.62,17.86,On Time
+905,508.6,22.5,High,Storm,Bike,4.42,40.86,Delayed
+906,1071.74,6.47,Medium,Clear,Van,0.91,26.28,Delayed
+907,981.85,28.76,Medium,Storm,Van,7.8,45.26,Delayed
+908,413.47,11.35,Low,Clear,Truck,2.2,13.41,On Time
+909,315.01,10.14,Medium,Rain,Bike,2.78,16.57,On Time
+910,458.73,4.89,Low,Clear,Bike,2.78,15.36,On Time
+911,710.4,9.52,Low,Rain,Van,2.23,17.77,On Time
+912,325.34,26.36,Low,Clear,Truck,0.51,11.53,On Time
+913,750.86,29.89,Low,Clear,Van,5.97,23.39,On Time
+914,494.25,11.37,High,Clear,Van,7.75,23.77,On Time
+915,664.7,13.73,High,Clear,Van,2.18,24.12,Delayed
+916,526.17,21.8,Medium,Storm,Bike,5.47,34.29,Delayed
+917,356.89,26.64,Medium,Clear,Truck,6.06,19.83,On Time
+918,1138.4,17.99,Low,Clear,Van,6.86,30.47,Delayed
+919,917.51,12.05,Medium,Rain,Bike,3.67,39.28,Delayed
+920,172.44,12.67,High,Clear,Van,2.77,10.05,On Time
+921,1042.82,21.02,High,Storm,Bike,2.94,72.4,Delayed
+922,587.48,0.59,Medium,Rain,Truck,5.84,26.65,Delayed
+923,1073.99,18.78,High,Clear,Bike,6.63,53.44,Delayed
+924,960.83,10.99,Low,Rain,Van,1.86,23.89,On Time
+925,513.13,23.93,High,Clear,Bike,3.28,28.08,Delayed
+926,31.85,3.24,Low,Clear,Van,7.26,9.08,On Time
+927,326.07,17.85,Medium,Clear,Truck,6.55,18.72,On Time
+928,652.25,14.69,Medium,Clear,Van,7.89,24.55,Delayed
+929,762.01,19.45,Medium,Rain,Van,6.16,29.06,Delayed
+930,313.18,2.41,Low,Storm,Truck,3.45,14.89,On Time
+931,171.53,17.61,High,Clear,Bike,4.93,14.49,On Time
+932,1002.74,17.06,Low,Clear,Van,5.46,25.32,Delayed
+933,1181.36,17.04,Medium,Storm,Bike,1.09,60.01,Delayed
+934,633.2,18.3,Low,Clear,Truck,4.58,20.4,On Time
+935,210.16,20.46,Low,Clear,Van,5.82,12.62,On Time
+936,330.41,24.25,Medium,Clear,Van,1.75,12.56,On Time
+937,26.98,8.46,Medium,Storm,Van,6.35,8.11,On Time
+938,1097.59,24.84,Low,Clear,Bike,4.88,35.97,Delayed
+939,145.71,15.2,Low,Rain,Bike,7.64,15.39,On Time
+940,693.94,2.77,Medium,Rain,Bike,0.82,27.58,Delayed
+941,332.5,2.23,High,Clear,Van,2.49,13.42,On Time
+942,667.24,10.36,High,Clear,Bike,5.01,36.05,Delayed
+943,783.45,23.65,Low,Rain,Bike,2.72,28.0,Delayed
+944,996.54,21.38,Medium,Clear,Truck,5.86,36.26,Delayed
+945,251.67,23.76,Low,Rain,Truck,6.19,15.76,On Time
+946,18.14,15.76,Low,Storm,Van,1.27,4.71,On Time
+947,168.58,13.49,Medium,Rain,Van,4.35,11.12,On Time
+948,1080.52,4.85,Medium,Rain,Bike,4.32,45.18,Delayed
+949,1049.3,10.18,Low,Rain,Van,3.27,27.05,Delayed
+950,718.91,13.3,Low,Rain,Truck,7.5,28.19,Delayed
+951,722.62,3.11,Low,Clear,Bike,6.71,25.52,Delayed
+952,799.72,7.01,High,Clear,Bike,5.73,40.64,Delayed
+953,214.57,18.15,High,Clear,Truck,5.86,15.98,On Time
+954,1097.72,22.2,Low,Rain,Van,3.96,29.47,Delayed
+955,505.43,29.95,Low,Clear,Bike,7.41,24.07,Delayed
+956,462.85,28.03,High,Rain,Van,5.71,25.2,Delayed
+957,625.11,19.46,High,Clear,Van,5.97,26.84,Delayed
+958,61.12,12.93,Medium,Rain,Van,6.96,10.54,On Time
+959,203.71,19.27,Low,Clear,Truck,2.56,9.66,On Time
+960,886.95,23.68,Low,Rain,Truck,6.55,31.76,Delayed
+961,103.94,3.99,Medium,Clear,Van,1.96,5.81,On Time
+962,725.77,12.59,Medium,Clear,Truck,3.09,24.73,Delayed
+963,298.19,25.27,Low,Clear,Van,3.02,12.32,On Time
+964,470.21,11.82,Medium,Rain,Truck,7.84,25.41,Delayed
+965,349.99,17.37,Low,Clear,Van,6.92,15.47,On Time
+966,430.03,17.84,High,Clear,Truck,5.76,23.74,On Time
+967,864.26,5.94,Low,Storm,Truck,5.95,36.92,Delayed
+968,360.06,11.19,Low,Rain,Bike,4.72,17.51,On Time
+969,681.85,10.37,Medium,Storm,Truck,7.6,38.56,Delayed
+970,573.88,1.27,Medium,Clear,Truck,4.22,21.15,On Time
+971,798.09,1.21,High,Clear,Truck,3.35,34.03,Delayed
+972,1124.51,25.04,Medium,Rain,Bike,1.72,45.76,Delayed
+973,880.42,8.56,Low,Clear,Truck,6.4,27.48,Delayed
+974,261.85,15.78,Medium,Rain,Truck,6.01,15.79,On Time
+975,42.26,9.31,Low,Clear,Bike,3.38,6.67,On Time
+976,318.41,28.25,High,Clear,Truck,0.69,15.89,On Time
+977,716.12,8.15,Medium,Clear,Bike,6.79,30.43,Delayed
+978,66.45,13.17,Medium,Clear,Bike,0.59,5.67,On Time
+979,598.16,26.25,Low,Clear,Van,5.78,19.8,On Time
+980,718.23,25.34,Medium,Clear,Van,7.78,26.61,Delayed
+981,404.42,5.99,High,Storm,Van,3.78,24.54,Delayed
+982,926.24,24.18,High,Clear,Bike,2.26,43.99,Delayed
+983,132.38,14.02,Low,Rain,Truck,5.79,11.57,On Time
+984,94.79,14.75,Low,Rain,Bike,6.63,11.39,On Time
+985,875.19,4.44,High,Clear,Bike,4.6,42.65,Delayed
+986,597.11,2.88,High,Clear,Bike,7.75,33.73,Delayed
+987,827.64,21.97,Low,Rain,Van,0.89,21.63,On Time
+988,524.62,15.15,Medium,Rain,Truck,4.29,22.69,On Time
+989,299.45,13.39,Low,Rain,Van,5.89,14.15,On Time
+990,983.83,22.02,High,Rain,Truck,6.97,53.46,Delayed
+991,960.3,23.08,Low,Storm,Bike,1.84,41.24,Delayed
+992,835.16,5.19,Low,Clear,Van,6.5,22.8,On Time
+993,330.21,18.5,High,Clear,Van,4.65,16.91,On Time
+994,710.33,4.49,Low,Rain,Van,3.47,19.42,On Time
+995,436.36,22.67,Medium,Clear,Bike,1.49,16.84,On Time
+996,114.44,19.88,Medium,Rain,Van,6.99,12.52,On Time
+997,1101.19,28.72,Low,Clear,Van,1.68,25.07,Delayed
+998,168.5,2.53,Medium,Clear,Truck,2.82,8.68,On Time
+999,1140.53,2.18,Medium,Rain,Van,2.68,34.28,Delayed
+1000,537.98,8.82,Low,Clear,Bike,7.04,22.22,On Time

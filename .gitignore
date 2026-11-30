@@ -1,6 +1,26 @@
+
+# Python cache files
 __pycache__/
 *.pyc
-.venv/
-venv/
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables and credentials
 .env
+.env.*
+
+# Generated model files
+models/*.pkl
+models/*.joblib
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
